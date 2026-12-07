@@ -34,6 +34,7 @@ Branches currently in this repository:
 - `upstream/ihp-cmos5l`
 - `upstream/ihp130`
 - `upstream/main`
+- `upstream/main2`
 - `upstream/sky130`
 
 This README is generated from [`bench.yaml`](bench.yaml); do not edit it by hand.

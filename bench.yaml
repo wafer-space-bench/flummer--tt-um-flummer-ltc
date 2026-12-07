@@ -17,7 +17,7 @@ tapeouts:
   tag: tinytapeout/ttgf0p2/tt_um_flummer_ltc
   branch: tapeout/tinytapeout/ttgf0p2/tt_um_flummer_ltc
   page: https://app.tinytapeout.com/shuttles/ttgf0p2
-generated: '2026-10-17T23:39:41Z'
+generated: '2026-12-07T13:31:29Z'
 tooling: https://github.com/wafer-space/wafer.space-bench
 index: https://wafer-space-bench.github.io
 branches:
@@ -27,4 +27,5 @@ branches:
 - upstream/ihp-cmos5l
 - upstream/ihp130
 - upstream/main
+- upstream/main2
 - upstream/sky130
